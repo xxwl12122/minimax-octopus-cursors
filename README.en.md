@@ -23,6 +23,15 @@
 
 <br/>
 
+<!-- AI-CHAN-FAMILY-BANNER-START -->
+### 🌟 AI-Chan 18-Pack Cursor Collection (15 Characters + 3 Special Skins)
+> Part of the **18-pack AI-Chan 4K cursor collection (1,944 verified cursors)** · Browse the other 17 packs in the collection table below or on [GitHub Profile](https://github.com/xxwl12122)
+
+![AI-Chan 18-Pack Cursor Collection](docs/family.png)
+<!-- AI-CHAN-FAMILY-BANNER-END -->
+
+<br/>
+
 ### 🐙 珊瑚章鱼 Coral Octopus (Default)
 ![Coral Octopus 17-Cursor Overview](docs/preview_sheet.png)
 
@@ -71,3 +80,32 @@ This project is a **non-commercial derivative work**. Attribution and rights bou
 - **Reference Sheet (Entry #08, "MiniMax-chan · Octopus Trench")**: [lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets) (completion work under **CC BY-NC-SA 4.0**)
 
 The **[CC BY-NC-SA 4.0](./LICENSE)** license applies **only to this repository's derivative cursor files, scripts, playground, and docs**. Non-commercial use only. Rights holders may open an [Issue](https://github.com/xxwl12122/minimax-octopus-cursors/issues) for prompt removal.
+
+<!-- AI-CHAN-COLLECTION-START -->
+---
+
+## 🌟 AI-Chan Cursor Collection (18 Packs · 15 Characters + 3 Skins)
+
+> All 18 packs include **all 17 Windows 11/10 cursor states**, **2 themes × 3 sizes (108 verified 4K `.cur`/`.ani` files each — 1,944 total)**, and **interactive GitHub Pages playgrounds**. Original character artists and license statuses are credited individually; see each repo's `LICENSE` for exact scope.
+
+| Character / Skin & Motif | Themes | Original Artist | GitHub | Playground | Release |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| 🐱 Gemini-chan · Starlight Catgirl | Starlight Navy / Sakura Pink | ZipZipPipe | [GitHub](https://github.com/xxwl12122/gemini-neko-cursors) | [Try Online](https://xxwl12122.github.io/gemini-neko-cursors/) | [Latest ZIP](https://github.com/xxwl12122/gemini-neko-cursors/releases/latest) |
+| 🐳 DeepSeek-chan · Whale Maid | Deep Ocean / Seafoam Pearl | ZipZipPipe | [GitHub](https://github.com/xxwl12122/deepseek-whale-cursors) | [Try Online](https://xxwl12122.github.io/deepseek-whale-cursors/) | [Latest ZIP](https://github.com/xxwl12122/deepseek-whale-cursors/releases/latest) |
+| 🦇 Grok-chan · Gothic Vampire | Gothic Gold / Crimson Moon | ZipZipPipe | [GitHub](https://github.com/xxwl12122/grok-xai-cursors) | [Try Online](https://xxwl12122.github.io/grok-xai-cursors/) | [Latest ZIP](https://github.com/xxwl12122/grok-xai-cursors/releases/latest) |
+| 🐉 GPT-chan · White Dragon | Sacred Pearl / Royal Amethyst | ZipZipPipe | [GitHub](https://github.com/xxwl12122/gpt-dragon-cursors) | [Try Online](https://xxwl12122.github.io/gpt-dragon-cursors/) | [Latest ZIP](https://github.com/xxwl12122/gpt-dragon-cursors/releases/latest) |
+| 🌼 Claude-chan · Amber Chrysanthemum | Amber / Cream Parchment | ZipZipPipe | [GitHub](https://github.com/xxwl12122/claude-sunburst-cursors) | [Try Online](https://xxwl12122.github.io/claude-sunburst-cursors/) | [Latest ZIP](https://github.com/xxwl12122/claude-sunburst-cursors/releases/latest) |
+| 🪭 Qwen-chan · Folding Fan | Indigo Fan / Porcelain Moon | ZipZipPipe | [GitHub](https://github.com/xxwl12122/qwen-fan-cursors) | [Try Online](https://xxwl12122.github.io/qwen-fan-cursors/) | [Latest ZIP](https://github.com/xxwl12122/qwen-fan-cursors/releases/latest) |
+| 🐰 MiMo-chan · Bunny Maid | Energetic Orange / Cream Bow | @Immyxxr | [GitHub](https://github.com/xxwl12122/mimo-bunny-cursors) | [Try Online](https://xxwl12122.github.io/mimo-bunny-cursors/) | [Latest ZIP](https://github.com/xxwl12122/mimo-bunny-cursors/releases/latest) |
+| 🫧 Seed-chan · Doubao Ring | Sky Cyan / Neon Violet | ZipZipPipe | [GitHub](https://github.com/xxwl12122/seed-doubao-cursors) | [Try Online](https://xxwl12122.github.io/seed-doubao-cursors/) | [Latest ZIP](https://github.com/xxwl12122/seed-doubao-cursors/releases/latest) |
+| 🌙 Kimi-chan · Crescent Prism | Midnight Prism / Lunar Silver | ZipZipPipe | [GitHub](https://github.com/xxwl12122/kimi-moonshot-cursors) | [Try Online](https://xxwl12122.github.io/kimi-moonshot-cursors/) | [Latest ZIP](https://github.com/xxwl12122/kimi-moonshot-cursors/releases/latest) |
+| 🦊 GLM-chan · Fennec Fox | Obsidian Fox / Ivory Frost | ZipZipPipe | [GitHub](https://github.com/xxwl12122/glm-fox-cursors) | [Try Online](https://xxwl12122.github.io/glm-fox-cursors/) | [Latest ZIP](https://github.com/xxwl12122/glm-fox-cursors/releases/latest) |
+| 〰️ MiniMax-chan · Soundwave Director | Coral Wave / Cyber Tech | @甶丶 | [GitHub](https://github.com/xxwl12122/minimax-wave-cursors) | [Try Online](https://xxwl12122.github.io/minimax-wave-cursors/) | [Latest ZIP](https://github.com/xxwl12122/minimax-wave-cursors/releases/latest) |
+| 🦉 Muse-chan · Snowy Owl | Snowy Cream / Nocturne Lantern | unknown | [GitHub](https://github.com/xxwl12122/muse-owl-cursors) | [Try Online](https://xxwl12122.github.io/muse-owl-cursors/) | [Latest ZIP](https://github.com/xxwl12122/muse-owl-cursors/releases/latest) |
+| 🧊 ERNIE-chan · Azure Cube | Azure Cube / Ivory Ribbon | ZipZipPipe | [GitHub](https://github.com/xxwl12122/ernie-cube-cursors) | [Try Online](https://xxwl12122.github.io/ernie-cube-cursors/) | [Latest ZIP](https://github.com/xxwl12122/ernie-cube-cursors/releases/latest) |
+| 🐱 LongCat-chan · Neon Neko | Citron Volt / Neon Tech | @甶丶 | [GitHub](https://github.com/xxwl12122/longcat-neko-cursors) | [Try Online](https://xxwl12122.github.io/longcat-neko-cursors/) | [Latest ZIP](https://github.com/xxwl12122/longcat-neko-cursors/releases/latest) |
+| 🥖 Mistral-chan · Baguette Cat | Ember Baguette / Cream Royale | ZipZipPipe | [GitHub](https://github.com/xxwl12122/mistral-baguette-cursors) | [Try Online](https://xxwl12122.github.io/mistral-baguette-cursors/) | [Latest ZIP](https://github.com/xxwl12122/mistral-baguette-cursors/releases/latest) |
+| ⚡ MiMo-chan · Techwear Bunny | Techwear Orange / Arctic Mecha | @甶丶 | [GitHub](https://github.com/xxwl12122/mimo-techwear-cursors) | [Try Online](https://xxwl12122.github.io/mimo-techwear-cursors/) | [Latest ZIP](https://github.com/xxwl12122/mimo-techwear-cursors/releases/latest) |
+| **🐙 MiniMax-chan · Octopus Trench** ⭐ Current Repo | Coral Octopus / Slate Press | unknown | [GitHub](https://github.com/xxwl12122/minimax-octopus-cursors) | [Try Online](https://xxwl12122.github.io/minimax-octopus-cursors/) | [Latest ZIP](https://github.com/xxwl12122/minimax-octopus-cursors/releases/latest) |
+| ❄️ DeepSeek-chan · Winter Whale | Winter Navy / Snowy Fluff | unknown | [GitHub](https://github.com/xxwl12122/deepseek-winter-cursors) | [Try Online](https://xxwl12122.github.io/deepseek-winter-cursors/) | [Latest ZIP](https://github.com/xxwl12122/deepseek-winter-cursors/releases/latest) |
+<!-- AI-CHAN-COLLECTION-END -->
